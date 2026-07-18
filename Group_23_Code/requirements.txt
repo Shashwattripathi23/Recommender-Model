@@ -1,0 +1,22 @@
+# --- core: data + numerics (needed by everything, and for the overlap analysis) ---
+numpy
+pandas
+scipy
+scikit-learn          # TF-IDF, TruncatedSVD, metrics, encoders
+tqdm
+
+# --- deep learning: LightGCN, SASRec, TIGER (install CUDA build separately, see note) ---
+torch
+
+# --- item-text content embeddings (pretrained encoders — you confirmed these are allowed) ---
+sentence-transformers # Sentence-T5 / SBERT, as in your A3 content.py
+transformers          # pulled in by sentence-transformers; listed for clarity
+
+# --- stage-2 reranker (optional but strong for the report) ---
+lightgbm
+
+# --- hyperparameter tuning (you already used this in A1) ---
+optuna
+
+# --- plots for the report ---
+matplotlib
